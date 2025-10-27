@@ -3,8 +3,9 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.patches import Wedge
 
-half_circle = Wedge((0,0),2,0,180,width=0.01)
+half_circle = Wedge((0,0),2,0,180,width=0.01,color='grey',fill=False)
 plt.gca().add_patch(half_circle)
+plt.axhline(0,-2,2,color='grey')
 
 plt.xlabel("Real")
 plt.ylabel("Imaginary")
@@ -12,7 +13,7 @@ plt.grid('both')
 
 alpha = 2
 u = (cmath.sqrt(3)+1j)/2
-z_initial = ((-2)**alpha)*(1j**(4*alpha))*(abs((cmath.sqrt(3)+1j)/((cmath.sqrt(3)-1j)**alpha)))
+z_initial = 2
 z_exit = 2j
 k=(cmath.log(2j)-cmath.log(z_initial))/(cmath.log(u))
 
@@ -46,6 +47,5 @@ for i in range(len(plot_data)-1):
         head_width=0.04, length_includes_head=True, color='#70c6ff'
     )
 
-plt.suptitle("Exercise 1 solution",fontweight='bold')
-plt.title(f"Li6 needs {round(k.real)} moves to exit the first room", fontweight='bold')
+plt.title(f"Solution to exercise 1\nLi6 needs {round(k.real)} moves to exit the first room", fontweight='bold', fontsize=14)
 plt.show()

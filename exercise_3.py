@@ -5,7 +5,6 @@ import matplotlib.pyplot as plt
 
 x = np.linspace(-6,6,1000)
 x_1 = np.linspace(0,6,1000)
-x_deco = np.linspace(-6,6,1000)
 
 y = (np.log((x+2)/(x+3)))/(x+3)
 y_1 = (np.log((x_1+2)/(x_1+3)))/(x_1+3)

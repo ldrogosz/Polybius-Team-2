@@ -3,8 +3,9 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.patches import Wedge
 
-half_circle = Wedge((0,0),2,0,180,width=0.01)
+half_circle = Wedge((0,0),2,0,180,width=0.01,color='grey',fill=False)
 plt.gca().add_patch(half_circle)
+plt.axhline(0,-2,2,color='grey')
 
 plt.xlabel("Real")
 plt.ylabel("Imaginary")

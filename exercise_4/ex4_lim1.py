@@ -1,5 +1,10 @@
 import numpy as np
 import matplotlib.pyplot as plt
+import sympy as sp
+
+x, y = sp.symbols("x y")
+limit = sp.limit((1-x)/(x**5),x,0)
+print(f"The limit y = (1-x)/(x**5)+1 as x→0 is: {limit}")
 
 x_1 = np.linspace(-100,-1e-10,1000000)
 x_2 = np.linspace(1e-10,100,1000000)

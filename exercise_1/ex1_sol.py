@@ -15,4 +15,3 @@ print(f"z_initial = {z_initial}")
 # This is based on what the solved outputs but with variables substituted to find a numerical answer
 number_of_moves = sp.solve(k-sp.ln(2j/2)/sp.ln((sp.sqrt(3)+1j)/2),k)
 print(f"The minimum number of moves is: {number_of_moves}")
-

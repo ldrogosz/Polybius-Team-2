@@ -4,7 +4,7 @@ import sympy as sp
 
 x, y = sp.symbols("x y")
 limit = sp.limit(((x)/(x-1))+1,x,1)
-print(f"The limit y = x/(x-1)+1 as x→1 is:{limit}")
+print(f"The limit y = x/(x-1)+1 as x→1 is: {limit}")
 
 x_1 = np.linspace(-100,1-1e-10,1000000)
 x_2 = np.linspace(1+1e-10,100,1000000)

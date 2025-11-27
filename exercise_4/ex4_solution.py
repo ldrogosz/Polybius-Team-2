@@ -14,7 +14,7 @@ print(f"ssub1: {s_sub1}\nssub2: {s_sub2}\nsset: {s_set}\nqset: {q_set}")
 s_powerset = [{},{comb(alpha,alpha-1)*1j},{sp.limit((1-x)/(x**5),x,0)},{comb(alpha,alpha-1)*1j, sp.limit((1-x)/(x**5),x,0)}]
 
 p_premise = (s_powerset==[{},{2},{"NaN"},{2, "NaN"}])
-q_premise = (s_set.intersection(q_set).intersection({"NaN"}) == set())
+q_premise = (s_set.intersection(q_set).intersection({"NaN"}) == {set})
 r_premise = not (not p_premise)
 
 main_premise = ((p_premise<=q_premise)<=p_premise)<=r_premise
